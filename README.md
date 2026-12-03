@@ -85,20 +85,20 @@
 <summary><h3>:zap: Recent GitHub Activity</h3></summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-2. ⭐ Starred [ersinkoc/AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory)<br>
-3. ⭐ Starred [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)<br>
-4. ⭐ Starred [PedroRochaFernandes/freelaflow](https://github.com/PedroRochaFernandes/freelaflow)<br>
-5. ⭐ Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)<br>
-6. ⭐ Starred [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp)<br>
-7. ⭐ Starred [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)<br>
-8. ⭐ Starred [we-promise/sure](https://github.com/we-promise/sure)<br>
-9. ⭐ Starred [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br>
-10. ⭐ Starred [codemure-official/ink-bleed-theme-changer](https://github.com/codemure-official/ink-bleed-theme-changer)<br>
+1. ⭐ Starred [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)<br>
+2. ⭐ Starred [yakhyo/uniface](https://github.com/yakhyo/uniface)<br>
+3. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
+4. ⭐ Starred [ersinkoc/AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory)<br>
+5. ⭐ Starred [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)<br>
+6. ⭐ Starred [PedroRochaFernandes/freelaflow](https://github.com/PedroRochaFernandes/freelaflow)<br>
+7. ⭐ Starred [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)<br>
+8. ⭐ Starred [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp)<br>
+9. ⭐ Starred [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)<br>
+10. ⭐ Starred [we-promise/sure](https://github.com/we-promise/sure)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-<p align="center">Last refresh: <b>Wednesday, December 2nd, 2026, 6:44:32 AM BRT</b>
+<p align="center">Last refresh: <b>Thursday, December 3rd, 2026, 9:08:06 AM BRT</b>
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
