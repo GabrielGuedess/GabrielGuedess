@@ -85,20 +85,20 @@
 <summary><h3>:zap: Recent GitHub Activity</h3></summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [matheusmongarde/rito](https://github.com/matheusmongarde/rito)<br>
-2. ⭐ Starred [shadcn-labs/pin-ui](https://github.com/shadcn-labs/pin-ui)<br>
-3. ⭐ Starred [spar/dpad](https://github.com/spar/dpad)<br>
-4. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-5. ⭐ Starred [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)<br>
-6. ⭐ Starred [yakhyo/uniface](https://github.com/yakhyo/uniface)<br>
+1. ⭐ Starred [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)<br>
+2. ⭐ Starred [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)<br>
+3. ⭐ Starred [gabrielbuzziv/emissor-nfse-nacional](https://github.com/gabrielbuzziv/emissor-nfse-nacional)<br>
+4. ⭐ Starred [matheusmongarde/rito](https://github.com/matheusmongarde/rito)<br>
+5. ⭐ Starred [shadcn-labs/pin-ui](https://github.com/shadcn-labs/pin-ui)<br>
+6. ⭐ Starred [spar/dpad](https://github.com/spar/dpad)<br>
 7. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-8. ⭐ Starred [ersinkoc/AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory)<br>
-9. ⭐ Starred [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)<br>
-10. ⭐ Starred [PedroRochaFernandes/freelaflow](https://github.com/PedroRochaFernandes/freelaflow)<br>
+8. ⭐ Starred [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)<br>
+9. ⭐ Starred [yakhyo/uniface](https://github.com/yakhyo/uniface)<br>
+10. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-<p align="center">Last refresh: <b>Monday, December 14th, 2026, 5:03:37 AM BRT</b>
+<p align="center">Last refresh: <b>Tuesday, December 15th, 2026, 2:24:17 AM BRT</b>
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
