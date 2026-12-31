@@ -86,19 +86,19 @@
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [osiris-tecnology/.github](https://github.com/osiris-tecnology/.github)<br>
-2. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-3. ⭐ Starred [nikhildesigns/uicoolkit](https://github.com/nikhildesigns/uicoolkit)<br>
-4. ⭐ Starred [mr-karan/paraph](https://github.com/mr-karan/paraph)<br>
-5. ⭐ Starred [KatrielMoses/MailAccess](https://github.com/KatrielMoses/MailAccess)<br>
-6. ⭐ Starred [Authula/authula](https://github.com/Authula/authula)<br>
-7. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-8. ⭐ Starred [corvo-technology/corvo-nfse](https://github.com/corvo-technology/corvo-nfse)<br>
-9. ⭐ Starred [indexable-inc/blaze](https://github.com/indexable-inc/blaze)<br>
-10. ⭐ Starred [volodymyr-malishevskyi/hostkeep](https://github.com/volodymyr-malishevskyi/hostkeep)<br>
+2. ⭐ Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br>
+3. ⬆️ Pushed undefined commit(s) to [osiris-tecnology/.github](https://github.com/osiris-tecnology/.github)<br>
+4. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
+5. ⭐ Starred [nikhildesigns/uicoolkit](https://github.com/nikhildesigns/uicoolkit)<br>
+6. ⭐ Starred [mr-karan/paraph](https://github.com/mr-karan/paraph)<br>
+7. ⭐ Starred [KatrielMoses/MailAccess](https://github.com/KatrielMoses/MailAccess)<br>
+8. ⭐ Starred [Authula/authula](https://github.com/Authula/authula)<br>
+9. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
+10. ⭐ Starred [corvo-technology/corvo-nfse](https://github.com/corvo-technology/corvo-nfse)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-<p align="center">Last refresh: <b>Thursday, December 31st, 2026, 2:36:22 PM BRT</b>
+<p align="center">Last refresh: <b>Thursday, December 31st, 2026, 7:56:36 PM BRT</b>
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
