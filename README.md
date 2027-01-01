@@ -86,19 +86,19 @@
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [osiris-tecnology/.github](https://github.com/osiris-tecnology/.github)<br>
-2. ⭐ Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br>
-3. ⬆️ Pushed undefined commit(s) to [osiris-tecnology/.github](https://github.com/osiris-tecnology/.github)<br>
-4. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-5. ⭐ Starred [nikhildesigns/uicoolkit](https://github.com/nikhildesigns/uicoolkit)<br>
-6. ⭐ Starred [mr-karan/paraph](https://github.com/mr-karan/paraph)<br>
-7. ⭐ Starred [KatrielMoses/MailAccess](https://github.com/KatrielMoses/MailAccess)<br>
-8. ⭐ Starred [Authula/authula](https://github.com/Authula/authula)<br>
-9. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
-10. ⭐ Starred [corvo-technology/corvo-nfse](https://github.com/corvo-technology/corvo-nfse)<br>
+2. ⬆️ Pushed undefined commit(s) to [osiris-tecnology/.github](https://github.com/osiris-tecnology/.github)<br>
+3. ⭐ Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br>
+4. ⬆️ Pushed undefined commit(s) to [osiris-tecnology/.github](https://github.com/osiris-tecnology/.github)<br>
+5. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
+6. ⭐ Starred [nikhildesigns/uicoolkit](https://github.com/nikhildesigns/uicoolkit)<br>
+7. ⭐ Starred [mr-karan/paraph](https://github.com/mr-karan/paraph)<br>
+8. ⭐ Starred [KatrielMoses/MailAccess](https://github.com/KatrielMoses/MailAccess)<br>
+9. ⭐ Starred [Authula/authula](https://github.com/Authula/authula)<br>
+10. ⬆️ Pushed undefined commit(s) to [GabrielGuedess/CodeLeap](https://github.com/GabrielGuedess/CodeLeap)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-<p align="center">Last refresh: <b>Friday, January 1st, 2027, 12:27:17 AM BRT</b>
+<p align="center">Last refresh: <b>Friday, January 1st, 2027, 8:37:08 AM BRT</b>
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
